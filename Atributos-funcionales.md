@@ -1,0 +1,1 @@
+![](https://github.com/mariahv9/ReyCanino_ARSW/blob/master/resources/funcional.png)
