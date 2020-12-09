@@ -1,5 +1,7 @@
 ## Escalabilidad
 
+Para la prueba de este atributo se realizaron unas configuraciones con AWS la cual nos permitiera hacer auto escalamiento si el sitio web está sometido a pruebas de estrés, estas se realizaron con JMeter. A continuación están los resultados obtenidos.
+
 ![](https://github.com/mariahv9/ReyCanino_ARSW/blob/master/resources/escalabilidad.png)
 
 ## Rendimiento
