@@ -4,14 +4,20 @@
 
 ## Rendimiento
 
+Para las pruebas de este atributo se realizo una encuesta el cual los usuarios calificaron la velocidad de los servicios y se obtuvieron los siguientes resultados.
+
 ![](https://github.com/mariahv9/ReyCanino_ARSW/blob/master/resources/rendimiento.png)
 
 ![](https://github.com/mariahv9/ReyCanino_ARSW/blob/master/resources/rendimiento2.png)
 
 ## Usabilidad
 
+Para las pruebas de este atributo se realizo una encuesta en la cual los usuarios calificaron su experiencia de usuario respecto a entenidimiento de los servicios y la interfaz gráfica del sitio web.
+
 ![](https://github.com/mariahv9/ReyCanino_ARSW/blob/master/resources/usabilidad.png)
 
 ## Seguridad
+
+Para las pruebas de este atributo se garantiza que el código sea personal, el cual no está publicado, únicamente el usuario tiene acceso a este por medio del correo electrónico.
 
 ![](https://github.com/mariahv9/ReyCanino_ARSW/blob/master/resources/seguridad.png)
